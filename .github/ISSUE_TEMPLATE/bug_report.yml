@@ -1,0 +1,28 @@
+name: UI bug · 오류 제보
+description: Report a problem with a control, rendering or profile. 한국어로 작성해도 됩니다.
+body:
+  - type: input
+    id: environment
+    attributes:
+      label: Version and device · 버전과 기기
+      description: Include the library version, Studio or player, and your operating system.
+      placeholder: 5.2.0, Studio Play, Windows
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce · 재현 방법
+      description: Start from a demo or share a short script. Remove private URLs and player data.
+      placeholder: |
+        1. Open LiquidGlassUI.rbxlx in Studio and press Play.
+        2. ...
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened and what did you expect? · 실제 결과와 기대한 결과
+      description: For visual issues, include graphics quality and window.Renderer if known.
+    validations:
+      required: true

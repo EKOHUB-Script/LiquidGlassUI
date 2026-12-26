@@ -1,0 +1,48 @@
+Liquid Glass UI 5.2.0
+https://github.com/EKOHUB-Script/LiquidGlassUI
+
+TRY IT
+Open LiquidGlassUI.rbxlx in Roblox Studio and press Play. Drag the window
+across your character and adjust Background blur. In Playground you can
+switch between English and 한국어, open the second example and try 64 icons.
+
+IN YOUR GAME
+1. Insert LiquidGlass.rbxmx under ReplicatedStorage. Check that the
+   ModuleScript is named LiquidGlass. LiquidGlass.luau contains the same code.
+2. Create a LocalScript in StarterPlayer > StarterPlayerScripts.
+3. Paste the contents of en/Settings.client.luau or en/Example.client.luau.
+   Press Play. Right Shift toggles Settings. Left Alt toggles Example.
+
+Prefer a single script? Paste en/QuickStart.client.luau into a LocalScript
+instead of steps 1–3. It already contains the library and the settings UI.
+
+All examples in this package use local code. No HTTP access is required.
+Profiles last for the current session by default. GlassProfiles.server.luau
+is optional. Read the storage notes before installing it in a live game.
+Smoke.client.luau is an optional installation check for the ModuleScript.
+https://github.com/EKOHUB-Script/LiquidGlassUI/blob/v5.2.0/docs/api.md
+
+
+바로 체험하기
+Roblox Studio에서 LiquidGlassUI.rbxlx를 열고 플레이를 누르세요. 창을 캐릭터
+위로 옮기고 배경 흐림을 바꿔 보세요. 체험실에서 예제 언어를 바꾸고 알림과
+워터마크 예제, 아이콘 64개를 확인할 수 있습니다.
+
+내 게임에 설치하기
+1. ReplicatedStorage에 LiquidGlass.rbxmx를 가져오세요. ModuleScript 이름은
+   LiquidGlass입니다. LiquidGlass.luau에는 같은 코드가 들어 있습니다.
+2. StarterPlayer > StarterPlayerScripts에 LocalScript를 만드세요.
+3. ko/Settings.client.luau 또는 ko/Example.client.luau의 내용을 붙이고
+   플레이를 누르세요. 설정 창은 오른쪽 Shift, 알림 예제는 왼쪽 Alt로 여닫습니다.
+
+파일 하나로 실행하려면 위 과정 대신 ko/QuickStart.client.luau의 내용을
+LocalScript에 붙여 넣으세요. 이 파일에 라이브러리와 설정 창이 모두 들어 있습니다.
+
+패키지의 예제는 모두 로컬 코드를 사용하므로 HTTP 권한을 켤 필요가 없습니다.
+프로필은 기본적으로 한 세션 동안 유지됩니다. 게임에 GlassProfiles.server.luau를
+설치하려면 먼저 아래 프로필 항목을 읽어 보세요. Smoke.client.luau는 모듈을
+제대로 설치했는지 확인할 때만 쓰는 테스트입니다.
+https://github.com/EKOHUB-Script/LiquidGlassUI/blob/v5.2.0/docs/ko/api.md
+
+Usage terms / 사용 조건 — LICENSE
+Checksums / 파일별 SHA-256 — SHA256SUMS
